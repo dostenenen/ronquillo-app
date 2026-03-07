@@ -1,4 +1,11 @@
-@extends('layouts.app')
+<x-layout>
+<x-slot:heading>
+    Product List
+</x-slot>
+<x-table>
+    
+    
+    @extends('layouts.app')
 
 @section('content')
 <div class="container mt-5">
@@ -23,18 +30,7 @@
             @endforeach
         </tbody>
     </table>
-
-    <hr>
-
-    <h1>Tasks</h1>
-    <ul>
-        @foreach ($tasks as $task)
-            <li>{{ $task }}</li>
-        @endforeach
-    </ul>
-
-    <p>Global Variables:</p>
-    <p>{{ $sharedVariable }}</p>
-    <p>Product Key: {{ $productKey }}</p>
+</x-table>
+</x-layout>
 </div>
 @endsection
